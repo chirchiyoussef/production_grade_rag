@@ -1,39 +1,40 @@
 # =========================
-# Python Virtual Environment
+# Python environment
 # =========================
 ragenv/
 .venv/
 venv/
 
+__pycache__/
+*.py[cod]
+*.pyo
+
 # =========================
-# Node / Frontend
+# Node / Frontend dependencies
 # =========================
 node_modules/
 dist/
 build/
 
 # =========================
-# Database / Local Storage
-# =========================
-qdrant_storage/
-
-# =========================
-# Environment Secrets
+# Environment variables
 # =========================
 .env
 .env.*
 
 # =========================
-# OS / IDE
+# OS / IDE files
 # =========================
 .DS_Store
 .vscode/
 .idea/
 
 # =========================
-# Python Cache
+# Logs
 # =========================
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
+*.log
+
+# =========================
+# Optional (safe to ignore if local only)
+# =========================
+qdrant_storage/
