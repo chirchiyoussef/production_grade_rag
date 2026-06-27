@@ -1,0 +1,39 @@
+# =========================
+# Python Virtual Environment
+# =========================
+ragenv/
+.venv/
+venv/
+
+# =========================
+# Node / Frontend
+# =========================
+node_modules/
+dist/
+build/
+
+# =========================
+# Database / Local Storage
+# =========================
+qdrant_storage/
+
+# =========================
+# Environment Secrets
+# =========================
+.env
+.env.*
+
+# =========================
+# OS / IDE
+# =========================
+.DS_Store
+.vscode/
+.idea/
+
+# =========================
+# Python Cache
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
